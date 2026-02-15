@@ -1,0 +1,393 @@
+/* ============================================================
+   RESPONSIVE CSS
+   Breakpoints: 1024px | 768px | 480px
+============================================================ */
+
+/* ============================================================
+   TABLET  (max-width: 1024px)
+============================================================ */
+@media (max-width: 1024px) {
+
+  .container,
+  .duble,
+  .homiylar-container,
+  .thank {
+    width: 100%;
+    padding: 0 40px;
+  }
+
+  .layout-container,
+  .additional-container {
+    padding: 0 40px;
+  }
+
+  /* HERO */
+  .text h2 {
+    font-size: 32px;
+    line-height: 40px;
+  }
+
+  .text p {
+    font-size: 15px;
+  }
+
+  .image img {
+    width: 210px;
+    height: auto;
+  }
+
+  /* WHAT */
+  .imageis img {
+    width: 210px;
+    height: auto;
+  }
+
+  /* LAYOUT CARDS */
+  .cards {
+    gap: 20px;
+  }
+
+  .card {
+    padding: 25px 18px;
+  }
+
+  /* ADDITIONAL CARDS */
+  .cards2 {
+    gap: 20px;
+  }
+
+  .card2 {
+    width: calc(50% - 10px);
+  }
+
+  /* HOMIYLAR */
+  .homiylar-container {
+    justify-content: center;
+    gap: 30px;
+  }
+}
+
+
+/* ============================================================
+   MOBILE  (max-width: 768px)
+============================================================ */
+@media (max-width: 768px) {
+
+  /* --- HEADER --- */
+  .header {
+    height: auto;
+    padding: 14px 0;
+  }
+
+  .container {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+    padding: 0 24px;
+  }
+
+  .nav {
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+  }
+
+  .nav a {
+    font-size: 14px;
+    padding: 6px 0;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+  }
+
+  .nav a:last-child {
+    border-bottom: none;
+  }
+
+  /* --- HERO --- */
+  .main {
+    padding: 50px 0;
+  }
+
+  .duble {
+    flex-direction: column-reverse;
+    gap: 36px;
+    padding: 0 24px;
+  }
+
+  .text {
+    width: 100%;
+    text-align: center;
+  }
+
+  .text h2 {
+    font-size: 28px;
+    line-height: 36px;
+    margin-bottom: 14px;
+  }
+
+  .text p {
+    font-size: 15px;
+    line-height: 25px;
+    margin-bottom: 24px;
+  }
+
+  .btn {
+    display: inline-block;
+    padding: 14px 32px;
+  }
+
+  .image {
+    width: 100%;
+    text-align: center;
+  }
+
+  .image img {
+    width: 65%;
+    max-width: 260px;
+    height: auto;
+  }
+
+  .image p {
+    font-size: 12px;
+    margin-top: 10px;
+  }
+
+  /* --- HOMIYLAR --- */
+  .homiylar {
+    padding: 30px 0;
+  }
+
+  .homiylar-container {
+    justify-content: center;
+    gap: 24px;
+    padding: 0 24px;
+  }
+
+  .homiylar-container img {
+    height: 30px;
+  }
+
+  /* --- WHAT --- */
+  .what {
+    padding: 55px 0;
+  }
+
+  .thank {
+    flex-direction: column;
+    gap: 36px;
+    padding: 0 24px;
+  }
+
+  .textis {
+    width: 100%;
+    text-align: center;
+    order: 2;
+  }
+
+  .textis h2 {
+    font-size: 26px;
+    line-height: 33px;
+    margin-bottom: 14px;
+  }
+
+  .textis p {
+    font-size: 14px;
+    line-height: 23px;
+  }
+
+  .imageis {
+    width: 100%;
+    text-align: center;
+    order: 1;
+  }
+
+  .imageis img {
+    width: 65%;
+    max-width: 260px;
+    height: auto;
+  }
+
+  .imageis p {
+    margin-top: 10px;
+    font-size: 12px;
+  }
+
+  /* --- LAYOUT --- */
+  .layout {
+    padding: 55px 0;
+  }
+
+  .layout-container {
+    padding: 0 24px;
+  }
+
+  .layout-container h2 {
+    font-size: 25px;
+    line-height: 32px;
+  }
+
+  .layout-container > p {
+    font-size: 14px;
+  }
+
+  .layout-container > img {
+    width: 60%;
+    max-width: 220px;
+  }
+
+  .cards {
+    flex-direction: column;
+    gap: 18px;
+    margin-top: 36px;
+  }
+
+  .card {
+    width: 100%;
+    padding: 28px 22px;
+  }
+
+  .card h4 {
+    font-size: 17px;
+  }
+
+  .card img {
+    width: 80px;
+  }
+
+  .card p {
+    font-size: 13px;
+  }
+
+  /* --- ADDITIONAL --- */
+  .additional {
+    padding: 55px 0;
+  }
+
+  .additional-container {
+    padding: 0 24px;
+  }
+
+  .additional-container h2 {
+    font-size: 25px;
+    margin-bottom: 28px;
+  }
+
+  .cards2 {
+    flex-direction: column;
+    gap: 32px;
+  }
+
+  .card2 {
+    width: 100%;
+  }
+
+  .card2 h4 {
+    font-size: 17px;
+  }
+
+  .card2 p {
+    font-size: 14px;
+  }
+
+  /* --- FOOTER --- */
+  .footer p {
+    font-size: 11px;
+    padding: 0 24px;
+    line-height: 18px;
+  }
+}
+
+
+/* ============================================================
+   SMALL MOBILE  (max-width: 480px)
+============================================================ */
+@media (max-width: 480px) {
+
+  .container,
+  .duble,
+  .homiylar-container,
+  .thank,
+  .layout-container,
+  .additional-container {
+    padding: 0 16px;
+  }
+
+  /* HEADER */
+  .logo img {
+    width: 80px;
+  }
+
+  /* HERO */
+  .text h2 {
+    font-size: 23px;
+    line-height: 31px;
+  }
+
+  .text p,
+  .textis p {
+    font-size: 14px;
+    line-height: 23px;
+  }
+
+  .btn {
+    width: 100%;
+    text-align: center;
+    padding: 14px 20px;
+  }
+
+  .image img,
+  .imageis img {
+    width: 75%;
+  }
+
+  /* WHAT */
+  .textis h2 {
+    font-size: 22px;
+    line-height: 30px;
+  }
+
+  /* LAYOUT */
+  .layout-container h2,
+  .additional-container h2 {
+    font-size: 21px;
+  }
+
+  .layout-container > p {
+    font-size: 13px;
+  }
+
+  .card h4 {
+    font-size: 16px;
+  }
+
+  .card p {
+    font-size: 12px;
+    line-height: 19px;
+  }
+
+  .card img {
+    width: 65px;
+  }
+
+  /* ADDITIONAL */
+  .card2 h4 {
+    font-size: 16px;
+  }
+
+  .card2 p {
+    font-size: 13px;
+  }
+
+  /* HOMIYLAR */
+  .homiylar-container img {
+    height: 26px;
+  }
+
+  /* FOOTER */
+  .footer {
+    padding: 20px 0;
+  }
+
+  .footer p {
+    font-size: 10px;
+  }
+}
